@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "name": "La Ferrari (com Borekits)",
+    "price": 6.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "La Ferrari exclusiva com Borekits instalados. Performance máxima e estilo agressivo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "cars"
+  },
+  {
+    "id": 2,
+    "name": "La Ferrari (sem Borekit)",
+    "price": 3.50,
+    "salePrice": null,
+    "onSale": false,
+    "description": "La Ferrari original, linha de produção. Elegância e potencia puras.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "cars"
+  },
+  {
+    "id": 3,
+    "name": "Jeep Gladiador (com Borekits)",
+    "price": 6.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Jeep Gladiador equipado com Borekits. Off-road extremo e presença imponente.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "cars"
+  },
+  {
+    "id": 4,
+    "name": "Jeep Gladiador (sem Borekit)",
+    "price": 3.00,
+    "salePrice": null,
+    "onSale": false,
+    "description": "Jeep Gladiador versão original. Robustez e conforto para qualquer terreno.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "cars"
+  },
+  {
+    "id": 8,
+    "name": "Carro 414 de HP",
+    "price": 4.00,
+    "salePrice": null,
+    "onSale": false,
+    "description": "Motor tunado para 414 HP. Performance de competição para ruas.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "performance"
+  },
+  {
+    "id": 9,
+    "name": "Carro 300 de HP",
+    "price": 4.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "300 HP de potência. Equilíbrio perfeito entre performance e eficiência.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "performance"
+  },
+  {
+    "id": 10,
+    "name": "Modificar HP do carro",
+    "price": 3.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Serviço de tuning para aumentar HP do seu veículo. Personalizável.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 11,
+    "name": "Remover para-choque de carro",
+    "price": 1.50,
+    "salePrice": null,
+    "onSale": false,
+    "description": "Serviço de remoção de para-choque para visual mais esportivo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 12,
+    "name": "Colocar farol Glith",
+    "price": 2.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Instalação de faróis Glith. Iluminação premium e visual moderno.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 13,
+    "name": "Adicionar Bore Kits",
+    "price": 1.50,
+    "salePrice": null,
+    "onSale": false,
+    "description": "Instalação de Bore Kits profissionais. Melhora performance e visual.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 14,
+    "name": "Cromar carro",
+    "price": 3.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Cromagem completa do veículo. Brilho intenso e proteção duradoura.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 15,
+    "name": "Cromar rodas",
+    "price": 2.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Cromagem exclusiva para rodas. Destaque cada detalhe do seu veículo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "customization"
+  },
+  {
+    "id": 16,
+    "name": "10K de Coins (com word sale)",
+    "price": 3.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Pacote de 10.000 Coins com bônus de word sale. Entrega rápida.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 17,
+    "name": "20K de Coins (com word sale)",
+    "price": 4.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "20.000 Coins com word sale. Mais valor para seu investimento.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 18,
+    "name": "30K de Coins (com word sale)",
+    "price": 6.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "30.000 Coins com word sale. Pacote ideal para jogadores frequentes.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 19,
+    "name": "500K de Coins (sem word sale)",
+    "price": 5.50,
+    "salePrice": null,
+    "onSale": false,
+    "description": "500.000 Coins direto para sua conta. Sem word sale, maior valor.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 20,
+    "name": "10M de Money",
+    "price": 2.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "10 milhões de Money in-game. Recursos ilimitados para seu progresso.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 21,
+    "name": "20M de Money",
+    "price": 3.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "20 milhões de Money. Domine o jogo com recursos abundantes.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 22,
+    "name": "30M de Money",
+    "price": 3.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "30 milhões de Money. Fortuna virtual para todas as suas necessidades.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 23,
+    "name": "50M de Money",
+    "price": 4.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "50 milhões de Money. Riqueza suprema no universo do jogo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "currency"
+  },
+  {
+    "id": 24,
+    "name": "Conta Full CPM1 com King",
+    "price": 14.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Conta completa CPM1 com rank King. Todos os benefícios inclusos.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "accounts"
+  },
+  {
+    "id": 25,
+    "name": "Conta Full CPM1 sem King",
+    "price": 9.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Conta CPM1 completa, porém sem rank King. Excelente custo-benefício.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "accounts"
+  },
+  {
+    "id": 26,
+    "name": "Add Rank King",
+    "price": 5.50,
+    "salePrice": null,
+    "onSale": false,
+    "description": "Adquira o rank King para sua conta. Status máximo e privilégios.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "accounts"
+  },
+  {
+    "id": 27,
+    "name": "Carro com plot de anime",
+    "price": 4.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Customização exclusiva com plot de anime. Destaque-se com sua arte favorita.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots"
+  },
+  {
+    "id": 28,
+    "name": "Carro minimalista",
+    "price": 7.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Design limpo e sofisticado. Elegância atemporal para os mais exigentes.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots"
+  },
+  {
+    "id": 29,
+    "name": "Carro de drift",
+    "price": 5.50,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Preparado para drift com suspensão especial e pneus de alta performance.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots"
+  },
+  {
+    "id": 30,
+    "name": "Plots com pinças GG",
+    "price": 7.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Plots Full com pinças GG. Visual completo e exclusivo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots_full"
+  },
+  {
+    "id": 31,
+    "name": "Plots com 414 HP e faróis Glith",
+    "price": 13.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Plots Full com motor 414 HP e faróis Glith. Performance máxima e estilo.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots_full"
+  },
+  {
+    "id": 32,
+    "name": "Plots com faróis Glith, pinças GG e 414 HP",
+    "price": 15.00,
+    "salePrice": null,
+    "onSale": true,
+    "description": "Plots Full completo: faróis Glith, pinças GG e 414 HP. Ultimate customization.",
+    "image": "https://ik.imagekit.io/flckzkzh1/menu.png",
+    "category": "plots_full"
+  }
+]
